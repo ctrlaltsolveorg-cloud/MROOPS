@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. oops | Learn to Code</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Devicon Icon Font Library -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <div class="css-logo">
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+                <div class="mouth"></div>
+            </div>
+            <span>Mr. oops</span>
+            <div id="oops-bubble" class="speech-bubble"></div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#lectures">Lectures</a></li>
+                <li><a href="#my-stuffs">My Stuffs</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button id="theme-toggle" class="theme-switch" title="Toggle Dark Mode">
+                <div class="theme-switch-track">
+                    <div class="theme-switch-thumb">
+                        <!-- Sun Icon -->
+                        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                        <!-- Moon Icon -->
+                        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    </div>
+                </div>
+            </button>
+            <button class="cta-button">Sign In</button>
+            <button id="hamburger" class="hamburger" title="Menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Master Coding with <span class="highlight">Mr. oops</span></h1>
+            <p>Dive into programming with clear, engaging video lectures. Whether you're a beginner or advancing your skills, let's build something amazing together.</p>
+            <button class="primary-button">Start Learning</button>
+        </section>
+
+        <section id="lectures" class="lectures">
+            <h2 id="section-title">Explore Courses</h2>
+            
+            <!-- Course Grid -->
+            <div id="course-grid" class="video-grid">
+                <div class="video-card course-card" data-course="html">
+                    <div class="course-banner">
+                        <i class="devicon-html5-plain course-logo"></i>
+                        <span>HTML</span>
+                    </div>
+                    <div class="video-info"><h3>HTML Basics</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="css">
+                    <div class="course-banner">
+                        <i class="devicon-css3-plain course-logo"></i>
+                        <span>CSS</span>
+                    </div>
+                    <div class="video-info"><h3>CSS Mastery</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="javascript">
+                    <div class="course-banner">
+                        <i class="devicon-javascript-plain course-logo"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="video-info"><h3>JavaScript Fundamentals</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="python">
+                    <div class="course-banner">
+                        <i class="devicon-python-plain course-logo"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="video-info"><h3>Python for Beginners</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="c">
+                    <div class="course-banner">
+                        <i class="devicon-c-plain course-logo"></i>
+                        <span>C</span>
+                    </div>
+                    <div class="video-info"><h3>C Programming</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="cpp">
+                    <div class="course-banner">
+                        <i class="devicon-cplusplus-plain course-logo"></i>
+                        <span>C++</span>
+                    </div>
+                    <div class="video-info"><h3>C++ & OOP</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="sql">
+                    <div class="course-banner">
+                        <i class="devicon-mysql-plain course-logo"></i>
+                        <span>SQL</span>
+                    </div>
+                    <div class="video-info"><h3>SQL Queries</h3></div>
+                </div>
+                <div class="video-card course-card" data-course="dbms">
+                    <div class="course-banner">
+                        <i class="devicon-postgresql-plain course-logo"></i>
+                        <span>DBMS</span>
+                    </div>
+                    <div class="video-info"><h3>Database Concepts</h3></div>
+                </div>
+            </div>
+
+            <!-- Spreadsheet Lecture List (Hidden Default) -->
+            <div id="lecture-view" class="lecture-view" style="display: none;">
+                <button id="back-btn" class="back-btn">← Back to Courses</button>
+                <div class="spreadsheet-container">
+                    <div class="spreadsheet-header">
+                        <div class="col-thumb">Thumbnail</div>
+                        <div class="col-title">Lecture Title</div>
+                        <div class="col-action">Action</div>
+                    </div>
+                    <div id="lecture-list-body">
+                        <!-- Lectures will be injected here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="my-stuffs" class="lectures">
+            <h2 id="stuffs-title">My Stuffs</h2>
+            <div class="video-grid">
+                <!-- PPT / Presentation Link -->
+                <a href="https://docs.google.com/presentation/" target="_blank" class="stuff-link">
+                    <div class="video-card">
+                        <div class="course-banner">
+                            <i class="devicon-google-plain course-logo"></i>
+                            <span>Presentations</span>
+                        </div>
+                        <div class="video-info">
+                            <h3>Live PPT Presentations</h3>
+                            <p>Google Slides that I use to teach students and public audiences.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Website / Portfolio Link -->
+                <a href="https://codepen.io/trending" target="_blank" class="stuff-link">
+                    <div class="video-card">
+                        <div class="course-banner">
+                            <i class="devicon-chrome-plain course-logo"></i>
+                            <span>Websites</span>
+                        </div>
+                        <div class="video-info">
+                            <h3>Design Prototypes</h3>
+                            <p>Live demos of my UI/UX designs and website experiments.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Open Source / GitHub Link -->
+                <a href="https://github.com/MunGell/awesome-for-beginners" target="_blank" class="stuff-link">
+                    <div class="video-card">
+                        <div class="course-banner">
+                            <i class="devicon-github-plain course-logo"></i>
+                            <span>Open Source</span>
+                        </div>
+                        <div class="video-info">
+                            <h3>Awesome Projects</h3>
+                            <p>My public code contributions on GitHub [Sample found from web].</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Player Modal -->
+    <div id="video-modal" class="video-modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close-modal">&times;</span>
+            <div class="iframe-container">
+                <iframe id="youtube-player" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mr. oops. All rights reserved. | <a href="admin.html" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Admin Panel</a></p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
